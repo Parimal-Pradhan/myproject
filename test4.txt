@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-hello
-=======
-
->>>>>>> 442ab4e7e0fa29fe27e34ec7e6cbbf04de41750f
+Changes in test4.txt
